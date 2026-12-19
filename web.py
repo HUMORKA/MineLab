@@ -11,7 +11,16 @@ def font():return FileResponse("sources/CJK.otf")
 from pathlib import Path
 from fastapi import HTTPException, Response
 import os,threading
-REPORTS={"paper.pdf":"研究论文","design.pdf":"设计报告","source.zip":"文稿与源码"}
+REPORTS = {
+    "compare.html": "实验对照",
+    "paper-v2.pdf": "论文增补版",
+    "design-v2.pdf": "设计报告增补版",
+    "supplement.pdf": "追加实验",
+    "experiments.zip": "实验代码与统计",
+    "paper.pdf": "研究论文",
+    "design.pdf": "设计报告",
+    "source.zip": "文稿与源码",
+}
 def available():
     return {k:v for k,v in REPORTS.items() if Path("docs",k).is_file()}
 @app.get("/capabilities")

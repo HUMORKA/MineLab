@@ -1,5 +1,36 @@
 # MineLab 井下影像增强与安全帽复核
 
+## GitHub 归档版 · 2026-12-19
+
+井下低照度增强、域适配、小波重训与安全帽检测。基于原项目 6218780，新增 36 次增强训练与三套 YOLOv8n 检测器。保留原始数据划分、训练轨迹、最终权重和中间检查点。模型仅供研究与人工复核，未达到生产安全告警要求。
+
+[增补论文](docs/paper-v2.pdf) · [增补设计报告](docs/design-v2.pdf) · [实验摘要](docs/supplement.pdf) · [实验与复算指南](research/exposure_v1/README.md) · [全部权重索引](weights.csv)
+
+### 获取代码和模型
+
+在包含 NVIDIA 驱动的 Linux 环境使用 Git 克隆，子模块固定到 RetinexMamba 的 2ba2ba54214f0762db091601c06a1de74eae98ff。项目训练权重直接纳入 Git，无需 LFS。下载 GitHub 的源码压缩包时不会自动包含子模块内容。
+
+```bash
+git clone --recurse-submodules https://github.com/HUMORKA/MineLab.git
+cd MineLab
+sha256sum -c weights.sha256
+python scripts/link_upstream.py
+```
+
+| 文件或目录 | 用途 |
+|---|---|
+| [logs](logs) 与 [results](results) | 首轮与扩展训练日志、逐步 CSV、评估与检查点 |
+| [results/expanded](results/expanded) | 三种子和从零训练的对照，interrupted_301 为中断存档 |
+| [results/helmet2](results/helmet2) | 原检测器的 best、last、TensorBoard 事件和参数 |
+| [research/exposure_v1](research/exposure_v1) | R1–R7 增量权重、训练代码、日志、验证、阈值和复算表 |
+| [research/exposure_v1/det](research/exposure_v1/det) | fit_raw、fit_official、fit_mix 内的 weights 与日志 |
+| [research/lit_20261219](research/lit_20261219) | 参考文献、误差分解与分组诊断 |
+
+[权重校验清单](weights.sha256) 包括 200 个项目权重和 2 个外部对照模型。另有 3 个官方预训练权重由上游子模块提供。增量权重须配合对应主干和各阶段代码加载。日志含原服务器的路径和训练时的目录名称，异机复现请调整绝对路径。TensorBoard 事件文件已去掉机器名，事件内容不变。
+
+原始数据集、原视频、逐帧预测图目录、离线安装包及下载缓存未纳入仓库。文稿中保留项目原有的示例图。复现实验需按下文说明备齐数据并遵守上游代码、模型和数据集的许可。下文列出的服务器历史目录不一定存在于本次克隆中。完整安装说明以 configs/environment.lock 和 configs/installed.txt 为准。
+
+
 项目运行在服务器 /root/duty/MineLab。它包含官方检查点复核、受控微调、真实场景适配、补充训练、独立评测和一个只监听回环地址的 Vue 3 工作台。所有数字以对应的逐图或逐轮记录为准。
 
 ## 快速查看

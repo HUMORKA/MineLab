@@ -1,0 +1,3 @@
+[submodule "RetinexMamba"]
+    path = RetinexMamba
+    url = https://github.com/YhuoyuH/RetinexMamba.git
