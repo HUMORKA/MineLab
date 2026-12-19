@@ -1,0 +1,76 @@
+['/root/duty/MineLab', '/root/duty/MineLab/research/exposure_v1', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+Data OK 621 68 200 [0.39780543 0.48936904]
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+validation cached 34 GPU allocated GB 4.679572992
+42 Sat Dec 19 08:18:52 2026 group  step      psnr    lpips     bias      mae  delta  dark  mid  bright  worst
+R6fix     0 23.342012 0.222576 -0.02291 0.062634    0.0   0.0  0.0     0.0    0.0
+42 Sat Dec 19 08:19:02 2026 group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+R6fix    50 23.342037 0.222576 -0.022909 0.062634 0.000025 -0.000011 0.000007 0.000073 -0.000011
+42 Sat Dec 19 08:19:12 2026 group  step      psnr    lpips      bias      mae     delta     dark       mid    bright     worst
+R6fix   100 23.341896 0.222577 -0.022916 0.062635 -0.000118 0.000175 -0.000172 -0.000344 -0.000344
+42 Sat Dec 19 08:19:22 2026 group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+R6fix   150 23.342669 0.222575 -0.022888 0.062628 0.000656 -0.000753 0.000641 0.001964 -0.000753
+R6 SELECTED 42 {'R6ema': {'mean': 150, 'robust': 0}, 'R6fix': {'mean': 150, 'robust': 0}}
+43 Sat Dec 19 08:19:22 2026 group  step      psnr    lpips     bias      mae  delta  dark  mid  bright  worst
+R6fix     0 23.342012 0.222576 -0.02291 0.062634    0.0   0.0  0.0     0.0    0.0
+43 Sat Dec 19 08:19:32 2026 group  step      psnr    lpips      bias      mae     delta     dark       mid    bright     worst
+R6fix    50 23.341261 0.222577 -0.022938 0.062642 -0.000752 0.000918 -0.000841 -0.002219 -0.002219
+43 Sat Dec 19 08:19:43 2026 group  step      psnr    lpips      bias      mae     delta     dark       mid    bright     worst
+R6fix   100 23.341377 0.222577 -0.022934 0.062641 -0.000637 0.000778 -0.000713 -0.001878 -0.001878
+43 Sat Dec 19 08:19:53 2026 group  step      psnr    lpips      bias      mae     delta     dark       mid    bright     worst
+R6fix   150 23.340776 0.222578 -0.022956 0.062646 -0.001235 0.001508 -0.001378 -0.003645 -0.003645
+R6 SELECTED 43 {'R6ema': {'mean': 0, 'robust': 0}, 'R6fix': {'mean': 0, 'robust': 0}}
+44 Sat Dec 19 08:19:54 2026 group  step      psnr    lpips     bias      mae  delta  dark  mid  bright  worst
+R6fix     0 23.342012 0.222576 -0.02291 0.062634    0.0   0.0  0.0     0.0    0.0
+44 Sat Dec 19 08:20:04 2026 group  step      psnr    lpips     bias      mae     delta     dark       mid    bright     worst
+R6fix    50 23.341478 0.222577 -0.02293 0.062639 -0.000533 0.000647 -0.000584 -0.001578 -0.001578
+44 Sat Dec 19 08:20:15 2026 group  step      psnr    lpips      bias      mae     delta     dark       mid    bright     worst
+R6fix   100 23.340548 0.222579 -0.022964 0.062649 -0.001465 0.001786 -0.001602 -0.004346 -0.004346
+44 Sat Dec 19 08:20:25 2026 group  step     psnr   lpips      bias     mae     delta     dark       mid    bright     worst
+R6fix   150 23.34046 0.22258 -0.022968 0.06265 -0.001553 0.001901 -0.001714 -0.004603 -0.004603
+R6 SELECTED 44 {'R6ema': {'mean': 0, 'robust': 0}, 'R6fix': {'mean': 0, 'robust': 0}}
+R6 TRAINING COMPLETE Sat Dec 19 08:20:25 2026
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+real 20 of 100 Sat Dec 19 08:20:37 2026
+real 40 of 100 Sat Dec 19 08:20:48 2026
+real 60 of 100 Sat Dec 19 08:20:59 2026
+real 80 of 100 Sat Dec 19 08:21:11 2026
+real 100 of 100 Sat Dec 19 08:21:22 2026
+R0 real psnr mean absolute difference 7.815970093361102e-16 max 3.552713678800501e-15
+R0 real lpips mean absolute difference 3.9968028886505634e-17 max 9.71445146547012e-17
+R0 real ssim mean absolute difference 3.3306690738754695e-18 max 1.1102230246251565e-16
+dataset group   rule metric        R0      mean       sd     delta        lo       hi  wins
+   real R6ema   mean   psnr 22.451961 22.451714 0.000427 -0.000247 -0.000353 -0.00014    35
+   real R6ema robust   psnr 22.451961 22.451961 0.000000 -0.000000 -0.000000  0.00000     0
+   real R6fix   mean   psnr 22.451961 22.451713 0.000429 -0.000248 -0.000355 -0.00014    35
+   real R6fix robust   psnr 22.451961 22.451961 0.000000 -0.000000 -0.000000  0.00000     0
+sim 20 of 100 Sat Dec 19 08:21:25 2026
+sim 40 of 100 Sat Dec 19 08:21:28 2026
+sim 60 of 100 Sat Dec 19 08:21:30 2026
+sim 80 of 100 Sat Dec 19 08:21:33 2026
+sim 100 of 100 Sat Dec 19 08:21:36 2026
+R0 sim psnr mean absolute difference 4.263256414560601e-16 max 1.7763568394002505e-15
+R0 sim lpips mean absolute difference 2.2759572004815708e-17 max 5.551115123125783e-17
+R0 sim ssim mean absolute difference 1.6653345369377347e-18 max 5.551115123125783e-17
+dataset group   rule metric        R0      mean       sd    delta        lo       hi  wins
+    sim R6ema   mean   psnr 12.193976 12.194157 0.000315 0.000182  0.000170 0.000195   100
+    sim R6ema robust   psnr 12.193976 12.193976 0.000000 0.000000 -0.000000 0.000000     0
+    sim R6fix   mean   psnr 12.193976 12.194159 0.000318 0.000183  0.000171 0.000196   100
+    sim R6fix robust   psnr 12.193976 12.193976 0.000000 0.000000 -0.000000 0.000000     0
+mine 0 Sat Dec 19 08:21:38 2026
+mine 30 Sat Dec 19 08:22:16 2026
+mine 60 Sat Dec 19 08:22:49 2026
+mine 90 Sat Dec 19 08:23:26 2026
+mine 120 Sat Dec 19 08:24:00 2026
+              niqe    brisque  intensity  abs_change_vs_float
+model                                                        
+R0        3.782264  14.849027   0.495008             0.000978
+R6ema_42  3.782355  14.850961   0.495023             0.000979
+R6ema_43  3.783120  14.855907   0.494959             0.000979
+R6ema_44  3.782529  14.860394   0.494942             0.000980
+R6fix_42  3.782574  14.851339   0.495023             0.000979
+R6fix_43  3.783107  14.853873   0.494959             0.000979
+R6fix_44  3.782875  14.860276   0.494942             0.000980
+R6 EVALUATION COMPLETE Sat Dec 19 08:24:12 2026

@@ -1,0 +1,15 @@
+delta_mse 0.002358376812052334
+delta_bias2 0.002062939841151832
+delta_residual 0.0002954369709005127
+nonpositive denominators 0 fraction 0.8747286822908493 95pct [0.83493318 0.90197818]
+Expanded42 dB 0.0 [0. 0.]
+FixedOffset dB -0.04472632440331282 [-0.20739851  0.12178091]
+NoExposure dB -0.002105598310674923 [-0.06071184  0.05468526]
+NoWave dB -4.0820872080584456e-05 [-1.73107268e-04  8.49606424e-05]
+Official dB -0.306181510044109 [-0.77664398  0.17281622]
+RestoreMapping dB -0.22949469335263467 [-0.65844811  0.2048255 ]
+Official per-pixel crosscheck OK
+Control per-pixel crosscheck OK
+A per-pixel crosscheck OK
+B per-pixel crosscheck OK
+Full per-pixel crosscheck OK

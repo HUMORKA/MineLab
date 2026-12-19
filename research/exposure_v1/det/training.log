@@ -1,0 +1,14 @@
+Training fit_raw Sat Dec 19 03:35:07 2026
+TRAINED raw Sat Dec 19 03:37:00 2026
+Training fit_official Sat Dec 19 03:37:00 2026
+TRAINED official Sat Dec 19 03:39:26 2026
+Training fit_mix Sat Dec 19 03:39:26 2026
+TRAINED mix Sat Dec 19 03:41:49 2026
+Traceback (most recent call last):
+  File "/root/duty/MineLab/research/exposure_v1/detector.py", line 116, in <module>
+    if __name__=='__main__':main()
+  File "/root/duty/MineLab/research/exposure_v1/detector.py", line 104, in main
+    fr,boxes,metrics=infer(m,v,'val',tag)
+  File "/root/duty/MineLab/research/exposure_v1/detector.py", line 78, in infer
+    assert frames.gt.sum()==dict(val=648,test=691,extra=3622)[split]
+AttributeError: 'function' object has no attribute 'sum'

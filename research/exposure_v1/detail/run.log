@@ -1,0 +1,77 @@
+['/root/duty/MineLab', '/root/duty/MineLab/research/exposure_v1', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+ seed group  step      psnr    lpips      dark       mid    bright     worst
+   42    DC     0 23.342014 0.222576  0.000000  0.000000  0.000000  0.000000
+   42    DC   300 23.353848 0.223610 -0.088685  0.042375  0.079882 -0.088685
+   42    DC   600 23.324448 0.227238 -0.185587  0.028692  0.100012 -0.185587
+   42    DC   900 23.300905 0.228494 -0.171491 -0.007535  0.051986 -0.171491
+   42    DC  1200 23.299603 0.228980 -0.181274 -0.006950  0.056972 -0.181274
+   42  HF17     0 23.342014 0.222576  0.000000  0.000000  0.000000  0.000000
+   42  HF17   300 23.334803 0.223937 -0.018193 -0.008075  0.003585 -0.018193
+   42  HF17   600 23.317636 0.227492 -0.045608 -0.027499 -0.002345 -0.045608
+   42  HF17   900 23.311613 0.228650 -0.047578 -0.035612 -0.010424 -0.047578
+   42  HF17  1200 23.310047 0.229165 -0.050454 -0.037375 -0.010628 -0.050454
+ seed group  step      psnr    lpips      dark       mid    bright     worst
+   43    DC     0 23.342014 0.222576  0.000000  0.000000  0.000000  0.000000
+   43    DC   300 23.357716 0.224405 -0.120865  0.060767  0.105295 -0.120865
+   43    DC   600 23.327530 0.226808 -0.147153  0.029105  0.072705 -0.147153
+   43    DC   900 23.296867 0.228560 -0.152045 -0.014866  0.028979 -0.152045
+   43    DC  1200 23.292076 0.228857 -0.155840 -0.021502  0.024747 -0.155840
+   43  HF17     0 23.342014 0.222576  0.000000  0.000000  0.000000  0.000000
+   43  HF17   300 23.335070 0.224762 -0.020804 -0.007864  0.006549 -0.020804
+   43  HF17   600 23.321821 0.227053 -0.035746 -0.023424 -0.003297 -0.035746
+   43  HF17   900 23.313965 0.228731 -0.041929 -0.033501 -0.010914 -0.041929
+   43  HF17  1200 23.312302 0.229028 -0.043629 -0.035645 -0.012161 -0.043629
+ seed group  step      psnr    lpips      dark       mid    bright     worst
+   44    DC     0 23.342014 0.222576  0.000000  0.000000  0.000000  0.000000
+   44    DC   300 23.355347 0.222554 -0.100966  0.054712  0.085389 -0.100966
+   44    DC   600 23.318640 0.226860 -0.138342  0.005930  0.058957 -0.138342
+   44    DC   900 23.306013 0.229255 -0.192469  0.005960  0.074380 -0.192469
+   44    DC  1200 23.301708 0.229363 -0.186343 -0.002484  0.063792 -0.186343
+   44  HF17     0 23.342014 0.222576  0.000000  0.000000  0.000000  0.000000
+   44  HF17   300 23.335678 0.222962 -0.018233 -0.006367  0.004639 -0.018233
+   44  HF17   600 23.321135 0.227228 -0.033940 -0.025762 -0.004953 -0.033940
+   44  HF17   900 23.311901 0.229566 -0.050008 -0.035714 -0.007325 -0.050008
+   44  HF17  1200 23.310955 0.229660 -0.050024 -0.037049 -0.008817 -0.050024
+SELECTED group  seed   rule  step     model  val_psnr
+   DC    42   mean   300 DC_42_300 23.353848
+   DC    42 robust     0        R0 23.342014
+ HF17    42   mean     0        R0 23.342014
+ HF17    42 robust     0        R0 23.342014
+   DC    43   mean   300 DC_43_300 23.357716
+   DC    43 robust     0        R0 23.342014
+ HF17    43   mean     0        R0 23.342014
+ HF17    43 robust     0        R0 23.342014
+   DC    44   mean   300 DC_44_300 23.355347
+   DC    44 robust     0        R0 23.342014
+ HF17    44   mean     0        R0 23.342014
+ HF17    44 robust     0        R0 23.342014
+real 20 of 100 Sat Dec 19 03:17:23 2026
+real 40 of 100 Sat Dec 19 03:17:33 2026
+real 60 of 100 Sat Dec 19 03:17:43 2026
+real 80 of 100 Sat Dec 19 03:17:52 2026
+real 100 of 100 Sat Dec 19 03:18:02 2026
+R0 real psnr mean absolute difference 9.947598300641404e-16 max 3.552713678800501e-15
+R0 real lpips mean absolute difference 3.9968028886505634e-17 max 9.71445146547012e-17
+R0 real ssim mean absolute difference 7.760458942129844e-16 max 3.6637359812630166e-15
+dataset group   rule metric        R0      mean       sd     delta        lo        hi  wins
+   real    DC   mean   psnr 22.451961 22.328194 0.039462 -0.123767 -0.158365 -0.092047    11
+   real    DC robust   psnr 22.451961 22.451961 0.000000 -0.000000 -0.000000  0.000000     0
+   real  HF17   mean   psnr 22.451961 22.451961 0.000000 -0.000000 -0.000000  0.000000     0
+   real  HF17 robust   psnr 22.451961 22.451961 0.000000 -0.000000 -0.000000  0.000000     0
+sim 20 of 100 Sat Dec 19 03:18:05 2026
+sim 40 of 100 Sat Dec 19 03:18:07 2026
+sim 60 of 100 Sat Dec 19 03:18:09 2026
+sim 80 of 100 Sat Dec 19 03:18:11 2026
+sim 100 of 100 Sat Dec 19 03:18:13 2026
+R0 sim psnr mean absolute difference 5.151434834260726e-16 max 3.552713678800501e-15
+R0 sim lpips mean absolute difference 2.2759572004815708e-17 max 5.551115123125783e-17
+R0 sim ssim mean absolute difference 9.708900350346993e-16 max 2.6645352591003757e-15
+dataset group   rule metric        R0      mean       sd   delta        lo       hi  wins
+    sim    DC   mean   psnr 12.193976 12.218656 0.004325 0.02468  0.019539 0.029985    83
+    sim    DC robust   psnr 12.193976 12.193976 0.000000 0.00000 -0.000000 0.000000     0
+    sim  HF17   mean   psnr 12.193976 12.193976 0.000000 0.00000 -0.000000 0.000000     0
+    sim  HF17 robust   psnr 12.193976 12.193976 0.000000 0.00000 -0.000000 0.000000     0
+DETAIL COMPLETE Sat Dec 19 03:18:13 2026

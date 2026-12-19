@@ -1,0 +1,52 @@
+['/root/duty/MineLab', '/root/duty/MineLab/research/exposure_v1', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+feature count 38 response 0.029226653188875323 0.0898825332046054
+               psnr     lpips      bias     delta      dark       mid    bright     worst
+model                                                                                    
+F10_0_10  23.325438  0.222983 -0.023114 -0.016575  0.315003 -0.150400 -0.214567 -0.214567
+F10_0_5   23.344549  0.222718 -0.023012  0.002536  0.176455 -0.054320 -0.111985 -0.111985
+F10_1_10  23.657610  0.222251 -0.001755  0.315599 -0.476762  0.149520  1.177434 -0.476762
+F10_1_5   23.572365  0.222139 -0.012332  0.230352 -0.186786  0.173742  0.659408 -0.186786
+F1_0_10   23.299561  0.223147 -0.022764 -0.042452  0.298125 -0.208736 -0.222755 -0.222755
+F1_0_5    23.329931  0.222770 -0.022837 -0.012082  0.158017 -0.074326 -0.118777 -0.118777
+F1_1_10   23.624107  0.222448 -0.001405  0.282094 -0.483826  0.079114  1.149125 -0.483826
+F1_1_5    23.554686  0.222200 -0.012157  0.212673 -0.201633  0.146846  0.646495 -0.201633
+R0        23.342012  0.222576 -0.022910  0.000000  0.000000  0.000000  0.000000  0.000000
+FRAME SELECTED {'mean': 'F10_1_10', 'robust': 'R0'}
+real 20 of 100 Sat Dec 19 03:23:59 2026
+real 40 of 100 Sat Dec 19 03:24:09 2026
+real 60 of 100 Sat Dec 19 03:24:19 2026
+real 80 of 100 Sat Dec 19 03:24:28 2026
+real 100 of 100 Sat Dec 19 03:24:38 2026
+R0 real psnr mean absolute difference 9.947598300641404e-16 max 3.552713678800501e-15
+R0 real lpips mean absolute difference 3.9968028886505634e-17 max 9.71445146547012e-17
+R0 real ssim mean absolute difference 7.760458942129844e-16 max 3.6637359812630166e-15
+real   rule    model metric        R0      mean     delta        lo        hi
+  mean F10_1_10   psnr 22.451961 21.904529 -0.547432 -0.853917 -0.228335
+  mean F10_1_10  lpips  0.173996  0.176853  0.002857  0.001942  0.003832
+  mean F10_1_10   ssim  0.844480  0.840028 -0.004452 -0.006589 -0.002406
+  mean F10_1_10   bias  0.035614  0.055762  0.020149  0.018500  0.021789
+robust       R0   psnr 22.451961 22.451961  0.000000  0.000000  0.000000
+robust       R0  lpips  0.173996  0.173996  0.000000  0.000000  0.000000
+robust       R0   ssim  0.844480  0.844480  0.000000  0.000000  0.000000
+robust       R0   bias  0.035614  0.035614  0.000000  0.000000  0.000000
+sim 20 of 100 Sat Dec 19 03:24:40 2026
+sim 40 of 100 Sat Dec 19 03:24:42 2026
+sim 60 of 100 Sat Dec 19 03:24:43 2026
+sim 80 of 100 Sat Dec 19 03:24:45 2026
+sim 100 of 100 Sat Dec 19 03:24:47 2026
+R0 sim psnr mean absolute difference 5.151434834260726e-16 max 3.552713678800501e-15
+R0 sim lpips mean absolute difference 2.2759572004815708e-17 max 5.551115123125783e-17
+R0 sim ssim mean absolute difference 9.708900350346993e-16 max 2.6645352591003757e-15
+sim   rule    model metric        R0      mean     delta        lo        hi
+  mean F10_1_10   psnr 12.193976 12.814035  0.620060  0.544933  0.698408
+  mean F10_1_10  lpips  0.356015  0.348302 -0.007712 -0.008827 -0.006650
+  mean F10_1_10   ssim  0.609072  0.627861  0.018789  0.016192  0.021599
+  mean F10_1_10   bias -0.212912 -0.194151  0.018761  0.016347  0.021364
+robust       R0   psnr 12.193976 12.193976  0.000000  0.000000  0.000000
+robust       R0  lpips  0.356015  0.356015  0.000000  0.000000  0.000000
+robust       R0   ssim  0.609072  0.609072  0.000000  0.000000  0.000000
+robust       R0   bias -0.212912 -0.212912  0.000000  0.000000  0.000000
+FRAME COMPLETE

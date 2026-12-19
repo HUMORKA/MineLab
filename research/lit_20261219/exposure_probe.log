@@ -1,0 +1,6 @@
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+['/root/duty/MineLab', '/root/duty/MineLab/research/lit_20261219', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+local False parameters 2530 initial max error 0.0 output-layer gradient norm 0.00016467267414554954
+local True parameters 2530 initial max error 0.0 output-layer gradient norm 0.0001953720930032432
+PASS ['low00009.png', 'low00405.png'] No training or saved checkpoint.

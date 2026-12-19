@@ -1,0 +1,23 @@
+['/root/duty/MineLab', '/root/duty/MineLab/research/exposure_v1', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+copied fixed tests test 668
+copied fixed tests extra 542
+views val 150 632 Sat Dec 19 03:25:38 2026
+views val 300 632 Sat Dec 19 03:26:40 2026
+views val 450 632 Sat Dec 19 03:27:20 2026
+views val 600 632 Sat Dec 19 03:27:58 2026
+views complete val 632
+views train 150 1797 Sat Dec 19 03:28:30 2026
+views train 300 1797 Sat Dec 19 03:28:53 2026
+views train 451 1797 Sat Dec 19 03:29:27 2026
+views train 601 1797 Sat Dec 19 03:30:05 2026
+views train 751 1797 Sat Dec 19 03:30:44 2026
+views train 901 1797 Sat Dec 19 03:31:22 2026
+views train 1050 1797 Sat Dec 19 03:31:58 2026
+views train 1200 1797 Sat Dec 19 03:32:36 2026
+views train 1350 1797 Sat Dec 19 03:33:15 2026
+views train 1500 1797 Sat Dec 19 03:33:53 2026
+views train 1651 1797 Sat Dec 19 03:34:32 2026
+views complete train 1797
+VIEWS COMPLETE Sat Dec 19 03:35:04 2026

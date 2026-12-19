@@ -1,0 +1,12 @@
+               input                        target                          lift                    
+                mean    median       std      mean    median       std      mean    median       std
+subset                                                                                              
+external    0.055691  0.046057  0.030729  0.368802  0.376789  0.074717  0.313111  0.301598  0.072273
+fit         0.064059  0.056555  0.045358  0.442625  0.440148  0.104672  0.378566  0.381058  0.113542
+validation  0.051612  0.049580  0.033097  0.446885  0.453340  0.104638  0.395273  0.405949  0.115585
+validation Official avg output 0.423975 avg bias -0.02291 MAE 0.052795 corr.input 0.2386
+validation Expanded42 avg output 0.444576 avg bias -0.002309 MAE 0.048731 corr.input 0.2717
+external Official avg output 0.404416 avg bias 0.035614 MAE 0.063045 corr.input 0.0433
+external expanded42 avg output 0.428802 avg bias 0.06 MAE 0.073228 corr.input 0.0931
+external expanded43 avg output 0.424862 avg bias 0.05606 MAE 0.071133 corr.input 0.0694
+external expanded44 avg output 0.421758 avg bias 0.052956 MAE 0.069935 corr.input 0.0515

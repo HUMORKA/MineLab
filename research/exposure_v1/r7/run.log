@@ -1,0 +1,101 @@
+['/root/duty/MineLab', '/root/duty/MineLab/research/exposure_v1', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+Data OK 621 68 200 [0.39780543 0.48936904]
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+seed 42 learned 16270 weight tensors 26 Sat Dec 19 08:16:19 2026
+group  step      psnr    lpips     bias      mae  delta  dark  mid  bright  worst
+   R7     0 23.342012 0.222576 -0.02291 0.062634    0.0   0.0  0.0     0.0    0.0
+paired initial loss 0.1076483279466629 0.1076483279466629 scale grad 0.0015826835297048092
+R7 42 100 scale 0.00041883395169861615 Sat Dec 19 08:16:51 2026
+R7 42 200 scale 0.0012410837225615978 Sat Dec 19 08:17:02 2026
+R7 42 300 scale 0.0021683990489691496 Sat Dec 19 08:17:13 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7   300 23.397924 0.222463 -0.020802 0.062093 0.055912 -0.072069 0.056136 0.173476 -0.072069
+R7 42 400 scale 0.003011127933859825 Sat Dec 19 08:17:41 2026
+R7 42 500 scale 0.003328912891447544 Sat Dec 19 08:17:52 2026
+R7 42 600 scale 0.004075938370078802 Sat Dec 19 08:18:04 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7   600 23.486301 0.222301 -0.017015 0.061247 0.144288 -0.208213 0.131693 0.478666 -0.208213
+R7 42 700 scale 0.004282774869352579 Sat Dec 19 08:18:50 2026
+R7 42 800 scale 0.0047360314056277275 Sat Dec 19 08:19:10 2026
+R7 42 900 scale 0.004954279400408268 Sat Dec 19 08:19:30 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7   900 23.512585 0.222259 -0.015703 0.060995 0.170571 -0.257396 0.150452 0.580396 -0.257396
+R7 42 1000 scale 0.005052889231592417 Sat Dec 19 08:20:24 2026
+R7 42 1100 scale 0.005145815666764975 Sat Dec 19 08:20:45 2026
+R7 42 1200 scale 0.005209965631365776 Sat Dec 19 08:21:07 2026
+group  step     psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7  1200 23.51944 0.222249 -0.015341 0.060929 0.177427 -0.271039 0.154941 0.608005 -0.271039
+seed 43 learned 16270 weight tensors 26 Sat Dec 19 08:21:38 2026
+group  step      psnr    lpips     bias      mae  delta  dark  mid  bright  worst
+   R7     0 23.342012 0.222576 -0.02291 0.062634    0.0   0.0  0.0     0.0    0.0
+paired initial loss 0.08327437192201614 0.0832743719220161 scale grad -3.986129740951583e-06
+R7 43 100 scale 0.0009523308835923672 Sat Dec 19 08:22:21 2026
+R7 43 200 scale 0.0022329632192850113 Sat Dec 19 08:22:37 2026
+R7 43 300 scale 0.002312332857400179 Sat Dec 19 08:22:53 2026
+group  step      psnr    lpips      bias      mae   delta      dark      mid   bright     worst
+   R7   300 23.381243 0.222498 -0.021445 0.062252 0.03923 -0.049283 0.041024 0.119228 -0.049283
+R7 43 400 scale 0.003528534434735775 Sat Dec 19 08:23:36 2026
+R7 43 500 scale 0.004203572869300842 Sat Dec 19 08:23:53 2026
+R7 43 600 scale 0.005263566970825195 Sat Dec 19 08:24:10 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7   600 23.439363 0.222385 -0.019107 0.061692 0.097351 -0.130655 0.096726 0.307617 -0.130655
+R7 43 700 scale 0.006670031696557999 Sat Dec 19 08:24:42 2026
+R7 43 800 scale 0.00813280139118433 Sat Dec 19 08:24:54 2026
+R7 43 900 scale 0.008814680390059948 Sat Dec 19 08:25:06 2026
+group  step      psnr    lpips      bias      mae    delta      dark     mid   bright     worst
+   R7   900 23.461624 0.222343 -0.018135 0.061478 0.119613 -0.165578 0.11641 0.384552 -0.165578
+R7 43 1000 scale 0.009419959038496017 Sat Dec 19 08:25:37 2026
+R7 43 1100 scale 0.009687325917184353 Sat Dec 19 08:25:49 2026
+R7 43 1200 scale 0.009799916297197342 Sat Dec 19 08:26:00 2026
+group  step      psnr    lpips      bias      mae    delta      dark     mid   bright     worst
+   R7  1200 23.465347 0.222336 -0.017968 0.061442 0.123336 -0.171677 0.11961 0.397728 -0.171677
+seed 44 learned 16270 weight tensors 26 Sat Dec 19 08:26:18 2026
+group  step      psnr    lpips     bias      mae  delta  dark  mid  bright  worst
+   R7     0 23.342012 0.222576 -0.02291 0.062634    0.0   0.0  0.0     0.0    0.0
+paired initial loss 0.08441637456417084 0.0844163745641708 scale grad -0.0015218703774735332
+R7 44 100 scale 0.001625209697522223 Sat Dec 19 08:26:46 2026
+R7 44 200 scale 0.0025435867719352245 Sat Dec 19 08:26:58 2026
+R7 44 300 scale 0.0034001541789621115 Sat Dec 19 08:27:09 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7   300 23.390646 0.222475 -0.021081 0.062165 0.048633 -0.063312 0.049759 0.150722 -0.063312
+R7 44 400 scale 0.005316664930433035 Sat Dec 19 08:27:37 2026
+R7 44 500 scale 0.006731043569743633 Sat Dec 19 08:27:49 2026
+R7 44 600 scale 0.008716901764273643 Sat Dec 19 08:28:00 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid  bright     worst
+   R7   600 23.456533 0.222351 -0.018337 0.061535 0.114521 -0.163137 0.110104  0.3735 -0.163137
+R7 44 700 scale 0.01067261677235365 Sat Dec 19 08:28:31 2026
+R7 44 800 scale 0.011905191466212273 Sat Dec 19 08:28:43 2026
+R7 44 900 scale 0.012866566888988018 Sat Dec 19 08:28:56 2026
+group  step      psnr    lpips      bias      mae    delta      dark      mid   bright     worst
+   R7   900 23.489828 0.222298 -0.016781 0.061219 0.147816 -0.222026 0.136925 0.496784 -0.222026
+R7 44 1000 scale 0.013487826101481915 Sat Dec 19 08:29:26 2026
+R7 44 1100 scale 0.013787971809506416 Sat Dec 19 08:29:38 2026
+R7 44 1200 scale 0.013901895843446255 Sat Dec 19 08:29:51 2026
+group  step      psnr    lpips      bias      mae    delta     dark     mid   bright    worst
+   R7  1200 23.494844 0.222292 -0.016532 0.061171 0.152832 -0.23162 0.14075 0.516194 -0.23162
+R7 TRAINING COMPLETE Sat Dec 19 08:30:10 2026
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+group  seed   rule  step      model  val_psnr
+   R7    42   mean  1200 R7_42_1200 23.519440
+   R7    42 robust     0         R0 23.342012
+   R7    43   mean  1200 R7_43_1200 23.465347
+   R7    43 robust     0         R0 23.342012
+   R7    44   mean  1200 R7_44_1200 23.494844
+   R7    44 robust     0         R0 23.342012
+real 25 Sat Dec 19 08:30:31 2026
+real 50 Sat Dec 19 08:30:51 2026
+real 75 Sat Dec 19 08:31:11 2026
+real 100 Sat Dec 19 08:31:31 2026
+dataset group   rule metric        R0      mean       sd     delta        lo        hi  wins
+   real    R7   mean   psnr 22.451961 22.271104 0.040068 -0.180857 -0.274214 -0.088004    35
+   real    R7 robust   psnr 22.451961 22.451961 0.000000  0.000000 -0.000000  0.000000     0
+sim 25 Sat Dec 19 08:31:35 2026
+sim 50 Sat Dec 19 08:31:38 2026
+sim 75 Sat Dec 19 08:31:41 2026
+sim 100 Sat Dec 19 08:31:45 2026
+dataset group   rule metric        R0      mean       sd     delta        lo       hi  wins
+    sim    R7   mean   psnr 12.193976 12.389820 0.041136  0.195844  0.186067 0.206238   100
+    sim    R7 robust   psnr 12.193976 12.193976 0.000000 -0.000000 -0.000000 0.000000     0
+R7 EVALUATION COMPLETE Sat Dec 19 08:31:45 2026

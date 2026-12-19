@@ -1,0 +1,18 @@
+['/root/duty/MineLab', '/root/duty/MineLab/research/lit_20261219', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+fixed offset learned from 64 fit pairs -0.008099106709778425
+validation 2
+validation 18
+validation 34
+validation 50
+validation 66
+                    bias       psnr       mse  abs_mean_error  wins_vs_42    d_psnr
+model                                                                              
+Expanded42     -0.002309  23.648194  0.005816        0.048731           0  0.000000
+FixedOffset     0.005778  23.603467  0.005844        0.048641          34 -0.044726
+NoExposure     -0.004763  23.646088  0.005840        0.048958          32 -0.002106
+NoWave         -0.002313  23.648153  0.005816        0.048732          30 -0.000041
+Official       -0.022910  23.342012  0.006424        0.052795          27 -0.306182
+RestoreMapping -0.020569  23.418699  0.006299        0.051962          27 -0.229495
+DONE
