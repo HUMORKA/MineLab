@@ -1,0 +1,16 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+real ['HE', 12.98186034966109, 0.4176774829534216, 0.5506141145527362]
+real ['CLAHE', 12.138452349627684, 0.466479046298704, 0.39548554956912996]
+real ['Zero-DCE', 18.058754485471116, 0.5735961795280651, 0.3124702585488558]
+real ['SCI', 17.3618702810642, 0.5361556508546623, 0.30730471946299076]
+v1 ['HE', 14.235602768397309, 0.4193827348894171, 0.5915160000324249]
+v1 ['CLAHE', 9.627221973093734, 0.4031416007302581, 0.4732767562071482]
+v1 ['Zero-DCE', 14.860710917901919, 0.5588465316386646, 0.335148482521375]
+v1 ['SCI', 14.853782942354526, 0.5239249055425076, 0.3388697197039922]
+syn ['HE', 15.728357613846619, 0.7401339567116192, 0.30212848920375107]
+syn ['CLAHE', 12.881766698302766, 0.5983287341336498, 0.33581034250557423]
+syn ['Zero-DCE', 17.756390129248707, 0.8163338479288335, 0.16813194923102856]
+syn ['SCI', 15.428994864662082, 0.7498971982664477, 0.23294231697916984]

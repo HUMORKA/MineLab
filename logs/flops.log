@@ -1,0 +1,9 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+128 72 defaultdict(<class 'int'>, {<OpOverloadPacket(op='aten.convolution')>: 8873316864, <OpOverloadPacket(op='aten.bmm')>: 2589327360, <OpOverloadPacket(op='aten.mm')>: 1415577600}) 8 3646586880
+256 144 defaultdict(<class 'int'>, {<OpOverloadPacket(op='aten.convolution')>: 35493267456, <OpOverloadPacket(op='aten.bmm')>: 10357309440, <OpOverloadPacket(op='aten.mm')>: 5662310400}) 8 14586347520
+384 216 defaultdict(<class 'int'>, {<OpOverloadPacket(op='aten.convolution')>: 79859851776, <OpOverloadPacket(op='aten.bmm')>: 23303946240, <OpOverloadPacket(op='aten.mm')>: 12740198400}) 8 32819281920
+128 72 defaultdict(<class 'int'>, {<OpOverloadPacket(op='aten.convolution')>: 8896867584, <OpOverloadPacket(op='aten.bmm')>: 3533598720, <OpOverloadPacket(op='aten.mm')>: 472356864}) 9 3647374848
+256 144 defaultdict(<class 'int'>, {<OpOverloadPacket(op='aten.convolution')>: 35587467456, <OpOverloadPacket(op='aten.bmm')>: 14134394880, <OpOverloadPacket(op='aten.mm')>: 1889427456}) 9 14589499392
+384 216 defaultdict(<class 'int'>, {<OpOverloadPacket(op='aten.convolution')>: 80071800576, <OpOverloadPacket(op='aten.bmm')>: 31802388480, <OpOverloadPacket(op='aten.mm')>: 4251211776}) 9 32826373632

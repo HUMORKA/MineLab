@@ -1,0 +1,20 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+official validation 23.341962814331055
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+expanded42 trainable 16003
+expanded42 0 val 23.33132 best 23.33132 seconds 15.77
+expanded42 300 val 23.64543 best 23.64543 seconds 62.33
+expanded42 600 val 23.64819 best 23.64819 seconds 108.52
+expanded42 900 val 23.55822 best 23.64819 seconds 154.65
+expanded42 1200 val 23.57033 best 23.64819 seconds 200.83
+expanded43 trainable 16003
+expanded43 0 val 23.32342 best 23.32342 seconds 15.88
+expanded43 300 val 23.69719 best 23.69719 seconds 96.93
+expanded43 600 val 23.61569 best 23.69719 seconds 155.96
+expanded43 900 val 23.51150 best 23.69719 seconds 202.96
+expanded43 1200 val 23.49445 best 23.69719 seconds 253.47
+expanded44 trainable 16003
+expanded44 0 val 23.30124 best 23.30124 seconds 15.88
+expanded44 300 val 23.69017 best 23.69017 seconds 62.24

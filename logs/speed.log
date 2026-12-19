@@ -1,0 +1,7 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+{'model': 'Official', 'height': 720, 'width': 1280, 'params': 4589001, 'median_ms': 932.7182614997582, 'fps': 1.0711768351937039, 'peak_gb': 7.994322944}
+{'model': 'Official', 'height': 1080, 'width': 1920, 'params': 4589001, 'median_ms': 2182.3083419994873, 'fps': 0.45805163560825596, 'peak_gb': 17.946595328}
+{'model': 'Full', 'height': 720, 'width': 1280, 'params': 4603924, 'median_ms': 941.6895019994627, 'fps': 1.0618263915988453, 'peak_gb': 8.00553984}
+{'model': 'Full', 'height': 1080, 'width': 1920, 'params': 4603924, 'median_ms': 2202.8552814999784, 'fps': 0.45386296065594917, 'peak_gb': 17.968335872}

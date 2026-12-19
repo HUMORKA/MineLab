@@ -1,0 +1,34 @@
+{
+  "name": "CUMT-CMUID.zip",
+  "bytes": 2043356812,
+  "sha256": "095b86a363f9e1176ba9a858928300f551de17bd3e71bacc9644280bdec36f97",
+  "counts": {
+    "images": 2400,
+    "matched_images": 0,
+    "duplicate_images": 79,
+    ".png": 2400,
+    ".pdf": 1
+  },
+  "directories": [
+    [
+      "CUMID_600/CUMID_train_HR",
+      600
+    ],
+    [
+      "CUMID_600/CUMID_train_LR_bicubic/X2",
+      600
+    ],
+    [
+      "CUMID_600/CUMID_train_LR_bicubic/X4",
+      600
+    ],
+    [
+      "CUMID_600/CUMID_train_LR_bicubic/X8",
+      600
+    ],
+    [
+      "CUMID_600",
+      1
+    ]
+  ]
+}

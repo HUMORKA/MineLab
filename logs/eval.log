@@ -1,0 +1,27 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+samples real 100
+real Raw [9.71822e+00 1.98850e-01 0.00000e+00 1.00000e-04 5.56900e-02]
+real Gamma [1.579102e+01 6.138800e-01 2.307592e+01 1.000000e-04 2.062600e-01]
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+real Official [2.245196e+01 8.444800e-01 3.588849e+01 3.370000e-03 4.044200e-01]
+real Control [2.064602e+01 8.207100e-01 3.943829e+01 4.730000e-03 4.483200e-01]
+real A [2.061189e+01 8.208600e-01 3.924167e+01 4.610000e-03 4.484400e-01]
+real B [2.061099e+01 8.208500e-01 3.924753e+01 4.620000e-03 4.484700e-01]
+real Full [2.049145e+01 8.173300e-01 4.082319e+01 3.270000e-03 4.512100e-01]
+samples v1 15
+v1 Raw [7.77333e+00 1.95210e-01 0.00000e+00 5.00000e-05 5.94000e-02]
+v1 Gamma [1.232880e+01 5.626000e-01 2.038411e+01 5.000000e-05 2.163200e-01]
+v1 Official [2.183095e+01 8.268900e-01 3.163854e+01 7.300000e-04 4.434200e-01]
+v1 Control [2.236668e+01 8.090100e-01 3.624427e+01 7.740000e-03 4.888000e-01]
+v1 A [2.236438e+01 8.093000e-01 3.602135e+01 7.760000e-03 4.890600e-01]
+v1 B [2.236518e+01 8.093000e-01 3.602925e+01 7.770000e-03 4.890800e-01]
+v1 Full [2.236734e+01 8.063600e-01 3.779062e+01 6.380000e-03 4.919400e-01]
+samples mine 132
+mine Raw [0.      0.      0.      0.00805 0.37935]
+mine Gamma [0.      0.      8.99759 0.01114 0.5958 ]
+mine Official [0.000000e+00 0.000000e+00 3.778539e+01 2.670000e-03 4.950100e-01]
+mine Control [0.000000e+00 0.000000e+00 8.826594e+01 1.700000e-04 5.404600e-01]
+mine A [0.000000e+00 0.000000e+00 8.803562e+01 1.000000e-05 5.417900e-01]
+mine B [0.00000e+00 0.00000e+00 8.78872e+01 1.00000e-05 5.42150e-01]
+mine Full [ 0.       0.      93.36821  0.       0.52921]

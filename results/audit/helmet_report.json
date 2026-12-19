@@ -1,0 +1,34 @@
+{
+  "coverage": [
+    [
+      "train",
+      1797,
+      1797,
+      0
+    ],
+    [
+      "val",
+      632,
+      632,
+      0
+    ],
+    [
+      "test",
+      668,
+      668,
+      0
+    ]
+  ],
+  "classes": {
+    "people": 1049,
+    "carry objects": 176,
+    "helmet": 14807,
+    "car2": 9,
+    "hat": 432,
+    "no-helmet": 19173,
+    "person": 86
+  },
+  "images": 6421,
+  "unique": 6405,
+  "xml": 6421
+}

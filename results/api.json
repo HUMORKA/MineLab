@@ -1,0 +1,53 @@
+[
+  {
+    "model": "Official",
+    "maps": 0,
+    "boxes": 0,
+    "quality": [],
+    "ms": 244.8,
+    "elapsed": 0.908
+  },
+  {
+    "model": "A",
+    "maps": 2,
+    "boxes": 0,
+    "quality": [],
+    "ms": 250.1,
+    "elapsed": 0.58
+  },
+  {
+    "model": "B",
+    "maps": 4,
+    "boxes": 0,
+    "quality": [],
+    "ms": 242.7,
+    "elapsed": 1.465
+  },
+  {
+    "model": "Full",
+    "maps": 4,
+    "boxes": 0,
+    "quality": [],
+    "ms": 269.4,
+    "elapsed": 1.834
+  },
+  {
+    "model": "Blend",
+    "maps": 4,
+    "boxes": 2,
+    "quality": [
+      4.393,
+      11.007
+    ],
+    "ms": 461.7,
+    "elapsed": 2.017
+  },
+  {
+    "model": "Expanded42",
+    "maps": 4,
+    "boxes": 0,
+    "quality": [],
+    "ms": 229.8,
+    "elapsed": 2.218
+  }
+]

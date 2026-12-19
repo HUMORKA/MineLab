@@ -1,0 +1,31 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+complete expanded42
+complete expanded43
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+expanded44 trainable 16003
+expanded44 0 val 23.30124 best 23.30124 seconds 17.08
+expanded44 300 val 23.69016 best 23.69016 seconds 65.02
+expanded44 600 val 23.58027 best 23.69016 seconds 112.92
+expanded44 900 val 23.61122 best 23.69016 seconds 161.38
+expanded44 1200 val 23.58668 best 23.69016 seconds 209.82
+scratch trainable 4589001
+scratch 0 val 7.69619 best 7.69619 seconds 16.35
+scratch 300 val 17.16479 best 17.16479 seconds 100.36
+scratch 600 val 18.14549 best 18.14549 seconds 184.29
+scratch 900 val 19.28303 best 19.28303 seconds 268.32
+scratch 1200 val 19.33790 best 19.33790 seconds 352.25
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+Loading pretrained model LPIPS from /root/.cache/torch/hub/pyiqa/LPIPS_v0.1_alex-df73285e.pth
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+scratch real [18.11337168  0.75543014  0.32988052  0.46643883]
+expanded42 real [21.65329835  0.83669646  0.16862857  0.42880219]
+expanded43 real [21.76321634  0.83907733  0.17064534  0.42486164]
+expanded44 real [21.79540168  0.839301    0.16997189  0.42175848]
+scratch sim [16.08104024  0.64415753  0.40506571  0.49112033]
+expanded42 sim [13.32280664  0.63039791  0.33087282  0.41511755]
+expanded43 sim [12.9941374   0.62243481  0.33785894  0.40476497]
+expanded44 sim [12.90058191  0.61701132  0.33888984  0.40096022]
+EXPANDED_COMPLETE

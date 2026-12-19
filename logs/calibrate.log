@@ -1,0 +1,11 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Traceback (most recent call last):
+  File "/root/duty/MineLab/calibrate.py", line 59, in <module>
+    if __name__=="__main__":prepare()
+  File "/root/duty/MineLab/calibrate.py", line 33, in prepare
+    low=degrade(y)
+  File "/root/duty/MineLab/paired.py", line 15, in degrade
+    z=field(.15,.45)*(y**field(1.5,3)*trans+field(.2,.55)*(1-trans))+lamp
+RuntimeError: The size of tensor a (240) must match the size of tensor b (160) at non-singleton dimension 3

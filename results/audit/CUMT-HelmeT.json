@@ -1,0 +1,28 @@
+{
+  "name": "CUMT-HelmeT.zip",
+  "bytes": 1333252533,
+  "sha256": "443dd941879ed6af40c8e221a112e2288ccec32e854b98037038c87df9abd8c6",
+  "counts": {
+    "matched_xml": 0,
+    ".xml": 6421,
+    "images": 6421,
+    "matched_images": 3630,
+    "duplicate_images": 16,
+    ".jpg": 6421,
+    ".txt": 1
+  },
+  "directories": [
+    [
+      "an2",
+      6421
+    ],
+    [
+      "jpg2",
+      6421
+    ],
+    [
+      ".",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+Counter({'train_boxes': 6725, 'test_boxes': 2651, 'val_boxes': 2544, 'train': 1797, 'test': 668, 'val': 632})
+New https://pypi.org/project/ultralytics/8.4.247 available 😃 Update with 'pip install -U ultralytics'
+Ultralytics 8.3.40 🚀 Python-3.10.16 torch-2.1.2+cu118 CUDA:0 (NVIDIA GeForce RTX 3090, 24125MiB)
+[34m[1mengine/trainer: [0mtask=detect, mode=train, model=sources/yolov8n.pt, data=/root/duty/MineLab/data/detection2/raw.yaml, epochs=8, time=None, patience=100, batch=12, imgsz=480, save=True, save_period=-1, cache=False, device=0, workers=2, project=/root/duty/MineLab/results, name=helmet2, exist_ok=True, pretrained=True, optimizer=auto, verbose=False, seed=42, deterministic=True, single_cls=False, rect=False, cos_lr=False, close_mosaic=3, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=None, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/root/duty/MineLab/results/helmet2
+Downloading https://ultralytics.com/assets/Arial.ttf to '/root/.config/Ultralytics/Arial.ttf'...
+  0%|          | 0.00/755k [00:00<?, ?B/s]  1%|          | 8.00k/755k [00:00<00:16, 45.3kB/s]  3%|▎         | 24.0k/755k [00:00<00:10, 70.4kB/s]  5%|▌         | 40.0k/755k [00:00<00:14, 49.1kB/s] 10%|▉         | 72.0k/755k [00:00<00:07, 90.2kB/s] 18%|█▊        | 136k/755k [00:01<00:03, 168kB/s]   26%|██▋       | 200k/755k [00:01<00:02, 215kB/s] 35%|███▍      | 264k/755k [00:01<00:01, 254kB/s] 43%|████▎     | 328k/755k [00:01<00:01, 288kB/s] 48%|████▊     | 360k/755k [00:01<00:01, 292kB/s] 52%|█████▏    | 392k/755k [00:01<00:01, 284kB/s] 59%|█████▉    | 448k/755k [00:02<00:01, 289kB/s] 64%|██████▎   | 480k/755k [00:02<00:00, 291kB/s] 68%|██████▊   | 512k/755k [00:02<00:00, 297kB/s] 72%|███████▏  | 544k/755k [00:02<00:00, 302kB/s] 81%|████████  | 608k/755k [00:02<00:00, 365kB/s] 89%|████████▉ | 672k/755k [00:02<00:00, 391kB/s] 94%|█████████▍| 712k/755k [00:02<00:00, 390kB/s]100%|██████████| 755k/755k [00:02<00:00, 266kB/s]
+Traceback (most recent call last):
+  File "/root/duty/MineLab/mixed.py", line 53, in <module>
+    if "train" in sys.argv: train()
+  File "/root/duty/MineLab/mixed.py", line 49, in train
+    model.train(data=str(root/"raw.yaml"),epochs=8,batch=12,imgsz=480,seed=42,device=0,workers=2,amp=False,plots=False,project=str(Path("results").resolve()),name="helmet2",exist_ok=True,close_mosaic=3,verbose=False)
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/ultralytics/engine/model.py", line 799, in train
+    self.trainer = (trainer or self._smart_load("trainer"))(overrides=args, _callbacks=self.callbacks)
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/ultralytics/engine/trainer.py", line 155, in __init__
+    callbacks.add_integration_callbacks(self)
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/ultralytics/utils/callbacks/base.py", line 208, in add_integration_callbacks
+    from .tensorboard import callbacks as tb_cb
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/ultralytics/utils/callbacks/tensorboard.py", line 8, in <module>
+    from torch.utils.tensorboard import SummaryWriter
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/utils/tensorboard/__init__.py", line 12, in <module>
+    from .writer import FileWriter, SummaryWriter  # noqa: F401
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/utils/tensorboard/writer.py", line 10, in <module>
+    from tensorboard.compat.proto import event_pb2
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/tensorboard/compat/proto/event_pb2.py", line 12, in <module>
+    _runtime_version.ValidateProtobufRuntimeVersion(
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/google/protobuf/runtime_version.py", line 113, in ValidateProtobufRuntimeVersion
+    _ReportVersionError(
+  File "/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/google/protobuf/runtime_version.py", line 50, in _ReportVersionError
+    raise VersionError(msg)
+google.protobuf.runtime_version.VersionError: Detected incompatible Protobuf Gencode/Runtime versions when loading tensorboard/compat/proto/event.proto: gencode 6.33.6 runtime 6.31.1. Runtime version cannot be older than the linked gencode version. See Protobuf version guarantees at https://protobuf.dev/support/cross-version-runtime-guarantee.

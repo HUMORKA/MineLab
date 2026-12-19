@@ -1,0 +1,25 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Control trainable 1080
+Control 50 loss 0.07972 val 25.7862 best 25.7862 sec 7.4
+Control 100 loss 0.09531 val 25.7722 best 25.7862 sec 13.6
+Control 150 loss 0.14619 val 25.7346 best 25.7862 sec 19.8
+Control 200 loss 0.08857 val 25.7519 best 25.7862 sec 26.0
+Control 250 loss 0.10719 val 25.8012 best 25.8012 sec 32.3
+Control 300 loss 0.08378 val 25.8139 best 25.8139 sec 38.5
+A trainable 2263
+A 50 loss 0.07954 val 25.7826 best 25.7826 sec 6.4
+A 100 loss 0.09519 val 25.7646 best 25.7826 sec 12.6
+A 150 loss 0.14571 val 25.7153 best 25.7826 sec 18.9
+A 200 loss 0.08889 val 25.7499 best 25.7826 sec 25.2
+A 250 loss 0.10709 val 25.8039 best 25.8039 sec 31.5
+A 300 loss 0.08352 val 25.8171 best 25.8171 sec 37.9
+B trainable 16003
+B 50 loss 0.07954 val 25.7826 best 25.7826 sec 8.8
+B 100 loss 0.09518 val 25.7647 best 25.7826 sec 17.6
+B 150 loss 0.14570 val 25.7153 best 25.7826 sec 26.3
+B 200 loss 0.08886 val 25.7500 best 25.7826 sec 35.0
+B 250 loss 0.10699 val 25.8041 best 25.8041 sec 43.8
+B 300 loss 0.08351 val 25.8172 best 25.8172 sec 52.6
+STAGE1 COMPLETE

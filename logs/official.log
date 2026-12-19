@@ -1,0 +1,14 @@
+['/root/duty/MineLab', '/usr/local/miniconda3/envs/mine_mamba/lib/python310.zip', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/lib-dynload', '/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages']
+/usr/local/miniconda3/envs/mine_mamba/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+0 00690.png torch.Size([1, 3, 400, 600]) (8.091462967787537, 0.162600167813902, 26.316766592609543, 0.8771060771521025)
+10 00700.png torch.Size([1, 3, 400, 600]) (9.812146644689937, 0.3011282668593465, 17.098249854047125, 0.782487348253964)
+20 00710.png torch.Size([1, 3, 400, 600]) (7.812274909666549, 0.3159476002276054, 23.680947346453603, 0.9203542981031498)
+30 00720.png torch.Size([1, 3, 400, 600]) (11.094634395907995, 0.17377674036841526, 24.52561331808721, 0.9017331181475466)
+40 00730.png torch.Size([1, 3, 400, 600]) (11.85770194789008, 0.5412861707530378, 25.682251190679676, 0.9130504890480072)
+50 00740.png torch.Size([1, 3, 400, 600]) (8.350849436751039, 0.10982329023723301, 23.524061659648456, 0.8595456015029864)
+60 00750.png torch.Size([1, 3, 400, 600]) (9.169661405541598, 0.15698096431435857, 24.964128862694174, 0.87266112479239)
+70 00760.png torch.Size([1, 3, 400, 600]) (11.65026335568026, 0.2882825950545122, 16.28861616483719, 0.8059019475049339)
+80 00770.png torch.Size([1, 3, 400, 600]) (13.049130550792524, 0.20984445100510238, 19.08111873816561, 0.8456431108559942)
+90 00780.png torch.Size([1, 3, 400, 600]) (12.448993013304687, 0.2201067755191265, 17.614121610316523, 0.7919089673733514)
+mean [ 9.71821578  0.19885467 22.45196092  0.84448041]
