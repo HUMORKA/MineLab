@@ -1,0 +1,43 @@
+= 7　无参考质量与安全帽识别
++ 7.1　真实矿井留出场景
+表 5　MineHazeData 的 S04、S05。NIQE 和 BRISQUE 按自然场景统计计算，值越低越好。LOE 在 32×24 最大通道亮度图上逐对比较像素相对次序，报告每个像素的平均逆序计数。clip 为最大通道不低于 254 的像素比例，用于独立观察高亮裁切。
+@mine
+Full 相对原图降低了 NIQE 和 BRISQUE，但均逊于 Official。Full 的 LOE 为 93.37，校准后降为 16.42，亮度顺序更接近输入。原图与自身比较的 LOE 恒为零，任意偏暗的恒等映射也能取得这一数值，因此不能仅靠 LOE 选模。
+!mine.png 93
+图 4　真实矿井图像及其局部。两种无参考指标来自自然图像统计先验，对煤壁纹理、烟尘及单色场景可能存在偏差。
++ 7.2　固定检测器检验
+表 6　同一 YOLOv8n 在 668 张混合场景测试图上评估。AP50 与 AP50-95 为两类均值，后两列分别为未佩戴和佩戴类别在 0.50 至 0.95 阈值下的平均精度。Recall 为验证工具返回的平均召回率。
+@det
+采用 CUMT-HelmeT 公开整理版的可校验子集。去除无对应标注、无明确类别框或重复的样本，日期组按拍摄日划分，MHDD 组按连续百号块划分。训练、验证和测试各 1,797、632 和 668 张。检测器使用原图训练 8 轮，长边 480，批量 12，按验证集选择权重。所有测试分支使用相同缩放、PNG 编码与检测参数。
+Full 的平均召回率从 0.7212 降至 0.6770，融合后为 0.7211，仍无明确提升。增强可能改变检测器所依赖的颜色和边缘。不能据此认定去噪能降低漏检，也不能将混合场景的结果当作井下现场安全验证。
+= 8　不确定性与运行开销
++ 8.1　差值分析
+表 7　以图像为单位计算 Full 减 Official 的 PSNR 差，再有放回抽取等量图像 10,000 次。P2.5 与 P97.5 为重采样均值的分位数，Wins 为差值大于零的图像数量。
+@delta
+真实集 real 的差值区间全为负，模拟矿井 sim 为正。标准合成集 syn 的提升也建立在真实集预训练模型迁移的前提下。v1 只有 15 对，区间跨零。相邻帧、同场景及相同退化程序会引入相关性，逐图重采样低估场景层面的不确定性。区间仅描述当前样本，未涵盖随机训练种子差异。
++ 8.2　专用权重与真值校正
+表 8　使用与各数据集一一对应的官方权重。前两列直接评价，后两列把输出按目标灰度均值比例缩放后重新评估。后者为量化图像上的诊断值，推理时无法取得参考亮度。
+@ref
+在合成 LOL-v2 上，专用权重达到 25.88 dB，远高于从真实集迁移的 Full。更换权重域或使用真值校正会显著改变排名。这里复现的是检查点推理，尚未完成从头训练及与原文完全一致口径下的误差验收。
++ 8.3　实时性与复杂度
+表 9　RTX 3090，FP32，批量 1，预热 3 次后每个分辨率同步测量 10 次。ms 为中位数，FPS 为平均耗时的倒数，GB 为 PyTorch 峰值已分配显存。未计入传输、解码和检测。
+@speed
+以 256×256 输入计算，THOP 可识别层的乘加量分别约为 45.93 和 46.02 GMAC，未覆盖自定义选择性扫描，不能作为模型完整 FLOPs。小波分支参数增加约 1.49 万。1080p 的推理速度不足 0.5 FPS，当前实现适合抽帧复核，不满足实时联动要求。
+= 9　结论与复现边界
+当前实验不支持把增强作为检测前的强制步骤。以单一真实集检查点为起点，短程适配有助于合成退化下的重建，却使真实配对集质量下降。在安全帽任务上，原始画面对应的固定检测器表现最好。校准融合降低了部分负面影响，不能替代原始画面的独立判断。
++ 9.1　局限与可检验的后续问题
+训练子集偏小且只使用一个随机种子。应重新按照明强度、设备和帧间相似性分层，扩大训练集，预先固定停止规则后在新矿区验证。曝光门控与小波残差是串行消融，仍缺少仅加入小波分支的独立组。真实场景无干净参考，退化模拟不能验证信号级去噪能力。
+当前模拟集只从一个归档块抽取，且源图灰度并不极低。真实严重欠曝、彩色警示灯和运动模糊需要单独标注。现有模型以单帧推理为主，无法保证连续帧亮度稳定。现场使用前需独立开展误报、漏报、时序一致性及人工复核试验。
++ 9.2　资料与复现入口
+实验环境为 Python 3.10.16、PyTorch 2.1.2、CUDA 11.8、Mamba 1.2.0.post1，种子 42。原作者仓库提交为 2ba2ba54（短版本号）。模型、逐图表、图示与复算脚本由项目说明文件索引。真实图像与模型参数遵循各自来源的使用条件。
++ 参考文献与数据来源
+[1] Wei C, Wang W, Yang W, Liu J. Deep Retinex Decomposition for Low-Light Enhancement. BMVC, 2018.
+[2] Yang W et al. From Fidelity to Perceptual Quality. IEEE Transactions on Image Processing, 2021. LOL-v2.
+[3] Cai Y et al. Retinexformer: One-stage Retinex-based Transformer for Low-light Image Enhancement. ICCV, 2023.
+[4] Gu A, Dao T. Mamba: Linear-Time Sequence Modeling with Selective State Spaces. COLM, 2024.
+[5] RetinexMamba. github.com/YhuoyuH/RetinexMamba. 代码、网络结构与预训练参数。
+[6] Yan Q et al. HVI: A New Color Space for Low-light Image Enhancement. CVPR, 2025.
+[7] Zhang R et al. The Unreasonable Effectiveness of Deep Features as a Perceptual Metric. CVPR, 2018.
+[8] CUMT-AIPR-Lab. MineHazeData 与矿井数据索引。github.com/CUMT-AIPR-Lab/CUMT-AIPR-Lab.
+[9] DsLMF+. Figshare, DOI 10.6084/m9.figshare.22654945. 数据包文件编号 40215118。
+[10] SEMHAQ/CUMT-Helmet-Dataset. GitHub 公开整理版。检测框使用 XML 中的 helmet 和 no-helmet 类别。

@@ -15,6 +15,9 @@ s+='\n[11] Guo C et al. Zero-Reference Deep Curve Estimation for Low-Light Image
 s=s.replace('原始帧应保留为安全监测的独立输入。','扩大训练覆盖后，三个种子的真实集平均 PSNR 为 21.74 dB，仍低于原模型的 22.45 dB，LPIPS 则从 0.1740 降至 0.1697。实际复核应保留原始帧。')
 s=s.replace('图像质量、检测效用和吞吐量分开报告。','图像质量、检测效用和吞吐量分开报告。附录 A、B 给出统一输入比较及复现结果，附录 C 检验扩大训练覆盖的效果。')
 s=s.replace('+ 1　研究问题','+ Abstract\nA brighter image can change the cues used by a hard-hat detector. We evaluate exposure gating and wavelet-domain filtering under a fixed RetinexMamba initialization. Two-stage adaptation improved reconstruction on simulated mine images by 1.82 dB, but reduced PSNR on LOL-v2-Real by 1.96 dB. Training with broader scene coverage reduced the average LPIPS distance from 0.1740 to 0.1697 across three seeds. The frozen detector achieved its highest AP50 on raw frames in the initial test. These findings support retaining the original frame for inspection.\n+ 1　研究问题')
+s=s.replace("实际复核应保留原始帧。","在 599 张独立矿井图上，原模型的 NIQE 最低，扩展模型的 BRISQUE 最低。另在 542 张新增图上，原图仍取得最高 AP50。实际复核应保留原始帧。")
+s=s.replace("附录 C 检验扩大训练覆盖的效果。","附录 C 检验扩大训练覆盖的效果，附录 D 至 F 分别检验矿井原图、新增检测样本及亮度充足场景。")
+s=s.replace("校准融合降低了部分负面影响，不能替代原始画面的独立判断。","校准融合降低了部分负面影响，不能替代原始画面的独立判断。三个种子的扩展实验缩小了与基线的真实集 PSNR 差距，LPIPS 平均降低 0.0042。在 599 张矿井原图与 542 张新增检测图上的复核也表明，画质指标与检测效果应分开判断。")
 s+=read('appendix')+'\n'
 for appendix in ('extended','field','origin','dark'):
     if (root/(appendix+'.txt')).is_file():s+=read(appendix)+'\n'
