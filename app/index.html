@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MineLab · 井下影像工作台</title>
+<script src="/vue.js"></script><link rel="stylesheet" href="/ui.css">
+<main id="lab" v-cloak @dragover.prevent @drop.prevent="batch($event.dataTransfer.files)">
+<header><b>◩ &nbsp; MINE / LAB</b><small>地下影像实验室 &nbsp; &nbsp; 01 / 增强评测</small></header>
+<section><aside>
+<label>输入源</label>
+<div class="drop" @click="$refs.file.click()">＋ 选择图片或视频<br><small>支持拖放与多选</small></div>
+<input ref="file" type="file" hidden multiple accept="image/*,video/mp4" @change="batch($event.target.files)">
+<button @click="$refs.dir.click()">批量文件夹</button><input ref="dir" type="file" hidden webkitdirectory @change="batch($event.target.files)">
+<button @click="demo">加载模拟矿井样例</button>
+<button v-if="hasStream" @click="stream" :disabled="busy||live">监控源抽帧</button>
+<label>增强模型</label><select v-model="model"><option v-for="(v,k) in models" :value="k">{{v}}</option></select>
+<label><input type="checkbox" v-model="det"> 同步检测安全帽</label>
+<label><input type="checkbox" v-model="iq"> NIQE / BRISQUE</label>
+<button class="primary" :disabled="busy||!last" @click="apply(last)">运行增强</button>
+<button v-if="busy||live" @click="stop=true">停止队列</button>
+<p>{{status}}</p>
+<small>研究原型 · 不用于现场安全决策</small>
+<p class="docs"><a v-for="(label,file) in reports" :href="'/reports/'+file" target="_blank" rel="noopener">{{label}} ↗　</a></p>
+</aside>
+<article v-if="r">
+<div class="bar"><strong>{{title}}</strong><small>{{r.ms}} ms &nbsp; {{r.fps}} FPS &nbsp; / &nbsp; GPU 前向</small></div>
+<div class="viewer" @mousemove="zoom" @mouseleave="$refs.lens.hidden=true">
+<img :src="r.before"><img class="over" :src="r.after" :style="{clipPath:'inset(0 0 0 '+cut+'%)'}">
+<i :style="{left:cut+'%'}"></i><span>原图</span><span class="right">增强</span><div ref="lens" hidden></div></div>
+<input class="range" type="range" v-model="cut">
+<div class="bar"><small>拖动滑块对比 · 悬停放大</small><a :href="r.after" download="enhanced.png">下载增强图 ↓</a></div>
+<p v-if="r.quality.length">NIQE {{r.quality[0]}}　 BRISQUE {{r.quality[1]}}</p>
+<div class="maps"><div v-for="(src,i) in r.maps"><img :src="src"><small>{{captions[i]}}</small></div></div>
+<div class="pair"><canvas v-for="i in 2" width="380" height="96"></canvas></div>
+<div class="pair"><div v-for="(src,i) in r.boxes"><small>{{i?'增强图检测':'原图检测'}}</small><img :src="src" style="width:100%"></div></div>
+<a v-for="(p,i) in outputs" :href="p.src" :download="i+'.png'">{{p.name}} ↓　</a>
+</article><article v-else>选择输入源以查看增强结果</article></section>
+<video ref="video" muted hidden></video></main>
+<script src="/ui.js"></script></html>

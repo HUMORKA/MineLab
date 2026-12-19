@@ -1,0 +1,15 @@
+split_seed: 42
+seeds: [42, 43, 44]
+steps: 1200
+validate_every: 300
+patch: 128
+batch: 4
+lr: 0.00005
+scratch_lr: 0.0002
+fft: 0.05
+perceptual: 0.02
+selection: max_full_validation_rgb_psnr_including_step_zero
+real_train: 621
+real_validation: 68
+synthetic_train: 200
+synthetic_every_second_batch: 1

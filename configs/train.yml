@@ -1,0 +1,6 @@
+seed: 42
+lr: 0.0002
+steps: 300
+batch: 4
+patch: 128
+check: 50
